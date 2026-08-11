@@ -28,4 +28,4 @@ BusinessFlow is a comprehensive, web-based Point of Sale (POS) and inventory man
 7. Navigate to `localhost/BusinessFlow` in your browser to launch the system!
 
 ## 📸 Screenshots
-*(Coming soon - add screenshots of your dashboard and POS screen here!)*
+*(Coming soon)*
