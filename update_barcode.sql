@@ -1,0 +1,1 @@
+ALTER TABLE Products ADD COLUMN barcode VARCHAR(50) UNIQUE AFTER category_id;
